@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+   background: brown !important;
+   
+   
+}
+
+ .navbar{
+    background: transparent;
+} 
+ .navbar-nav{
+      display: flex !important;
+      justify-content: end !important;
+      margin-left: 350px;
+      font-weight: bold;
+}
+.navbar-nav:hover{
+   color: white;
+}
+.card{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  border: none !important;
+  height: 50%;
+  width: 90vh;
+  background: transparent;
+
+  
+}
+.nav-item{
+   text-decoration: none;
+  
+   
+}
+.fa-location-crosshairs{
+   color: red;
+  font-size: larger;
+}
+.fa-envelope{
+  
+   color:black ;
+   font-size: larger;
+}
+.fa-phone{
+   color: green;
+   font-size: larger;
+}
+.fa-clock{
+   
+   font-size: larger;
+}
+.fa-house{
+   color:blue;
+   font-size: larger;
+}
+
+.fa-address-card{
+   color: green;
+   font-size: larger;
+}
+.fa-bars{
+   color: yellowgreen;
+   font-size: larger;
+}
+.fa-photo-film{
+   color: blue;
+   font-size: larger;
+}
+
+.fa-instagram{
+   color: pink;
+   font-size: larger;
+}
+.fa-facebook{
+   color:blue ;
+   font-size: larger;
+}
+.fa-linkedin{
+   color:blue ;
+   font-size: larger;
+}
+.fa-github{
+   color:black ;
+   font-size: larger;
+}
+.fa-whatsapp{
+   color:green ;
+   font-size: larger;
+}
+
+.quik a {
+   color: white;
+   font-size: larger;
+}
+.social a {
+    color: white;
+   font-size: larger;
+
+}
+
+footer .col-sm-3,footer .col-sm-3 h2,footer .col-sm-3 a,footer .col-sm-3 i{
+   background: transparent !important;
+}
+
+footer .col-sm-3 a{
+   color:white;
+}
+
+footer .col-sm-3 a:hover{
+   color: yellow;
+}
